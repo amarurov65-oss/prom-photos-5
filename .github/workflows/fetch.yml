@@ -23,7 +23,7 @@ jobs:
             [ -s "images/$name" ] && { echo "$name" >> manifest.txt; continue; }
             code=$(curl -sS -L -m 60 -A "Mozilla/5.0" -o "images/$name" -w "%{http_code}" "$url" || echo 000)
             sz=$(stat -c %s "images/$name" 2>/dev/null || echo 0)
-            if [ "$code" = "200" ] && [ "$sz" -gt 2000 ]; then echo "$name" >> manifest.txt; else echo "FAIL $name $code $sz $url"; rm -f "images/$name"; fi
+            if [ "$code" = "200" ] && [ "$sz" -gt 2000 ]; then if [ "$sz" -gt 300000 ]; then mogrify -auto-orient -resize "1000x1000>" -quality 82 -strip "images/$name" 2>/dev/null || true; fi; echo "$name" >> manifest.txt; else echo "FAIL $name $code $sz $url"; rm -f "images/$name"; fi
           done < list.txt
           echo "OK_COUNT $(wc -l < manifest.txt)  TOTAL_MB $(du -sm images | cut -f1)"
       - name: Commit
