@@ -2733,9 +2733,6 @@ https://backend.mydrop.com.ua/vendor/products/uploads/ff350b4b962814d6a2c0.png b
 https://backend.mydrop.com.ua/vendor/products/uploads/beecaa581454ff7e2eda.png batareyky-tabletky-nabir-ag1.png
 https://backend.mydrop.com.ua/vendor/products/uploads/ed66759ab6325982c147.png batareyky-tabletky-nabir-ag1-2.png
 https://backend.mydrop.com.ua/vendor/products/uploads/26f1fabaffc3a3e8ea9c.png batareyky-tabletky-nabir-ag1-3.png
-1%20litr%20BN-595-750x750.jpeg kastrulya-z-nerzhaviyuchoyi-stali-bn-595.jpeg
-2litra%20BN-316-750x750.jpg kazan-z-hranitnym-pokryttyam-bn-316.jpg
-1%20litra%20BN-321-750x750.jpg kastrulya-kvadratna-bn-321.jpg
 https://backend.mydrop.com.ua/vendor/products/uploads/4df33f1b44c5b574d864.png nabir-fihurok-minecraft.png
 https://backend.mydrop.com.ua/vendor/products/uploads/84b6cad99f5ef764f069.png nabir-fihurok-minecraft-2839.png
 https://backend.mydrop.com.ua/vendor/products/uploads/f7f6488cbfb90d657337.png nabir-fihurok-minecraft-2840.png
@@ -2805,3 +2802,6 @@ https://backend.mydrop.com.ua/vendor/products/uploads/85fc685e32f08038ce5b.png a
 https://backend.mydrop.com.ua/vendor/products/uploads/d18406293d25ea451ff8.png almazna-mozayika-vedmedyk-2.png
 https://backend.mydrop.com.ua/vendor/products/uploads/77dec115a3ca61dffdc7.png portatyvna-bluetooth-kolonka-ip67.png
 https://backend.mydrop.com.ua/vendor/products/uploads/a7f8931d3b018f3e8807.png portatyvna-bluetooth-kolonka-ip67-2.png
+https://optplatforma.com.ua/image/cache/catalog/catalog/kyxnya/Kastryulya%20iz%20nerzhaveyushchey%20stali%20s%20kryshkoy%202,1%20litr%20BN-595-750x750.jpeg kastrulya-z-nerzhaviyuchoyi-stali-bn-595.jpeg
+https://optplatforma.com.ua/image/cache/catalog/catalog/kyxnya/Kastryulya%20kazan%20s%20granitnym%20pokrytiyem%203,2litra%20BN-316-750x750.jpg kazan-z-hranitnym-pokryttyam-bn-316.jpg
+https://optplatforma.com.ua/image/cache/catalog/catalog/kyxnya/Kastryulya%20kazan%20s%20kryshkoy%20kvadratnyy%20granitnoye%20pokrytiye%205,1%20litra%20BN-321-750x750.jpg kastrulya-kvadratna-bn-321.jpg
